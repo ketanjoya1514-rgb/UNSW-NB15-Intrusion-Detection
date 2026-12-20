@@ -1,0 +1,47 @@
+# ---- Python environments and caches ----
+.venv/
+venv/
+venv312/
+python312/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ---- Private course submission tokens (never commit) ----
+token.txt
+
+# ---- Datasets (course-provided or downloadable; see data/README.md) ----
+*.csv
+*.parquet
+*.jsonl
+*.xlsx
+# keep my own small results and hand-made edge-case test files
+!02-random-forest/experiment_results.csv
+!04-final-project/dev/testsets/edge_cases.csv
+!04-final-project/dev/testsets/edge_invalid_ports.csv
+!04-final-project/dev/testsets/empty.csv
+!04-final-project/dev/testsets/one_row.csv
+
+# ---- Too large for GitHub (100 MB file limit) ----
+*.gguf
+*.zip
+
+# ---- Generated outputs ----
+04-final-project/dev/runs/
+04-final-project/upload_webportal/
+04-final-project/upload_gradescope/
+02-random-forest/randomForestModel.joblib
+03-llm-fine-tuning/data/*
+!03-llm-fine-tuning/data/stats.txt
+results*.xlsx
+
+# ---- Course material that is not my work ----
+03-llm-fine-tuning/model_report/
+03-llm-fine-tuning/Unsloth_Studio_Colab.ipynb
+
+# ---- Editor / OS / tool files ----
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

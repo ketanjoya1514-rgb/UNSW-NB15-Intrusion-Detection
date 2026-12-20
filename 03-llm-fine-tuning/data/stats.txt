@@ -1,0 +1,42 @@
+sources: UNSW_NB15_balanced_30k.csv, UNSW_NB15_training-set.csv, UNSW_NB15_testing-set.csv
+
+unique rows: 162287  (skipped 0 with unknown label/type)
+
+held-out test (untouched):
+  analysis            406
+  backdoor            376
+  dos                1100
+  exploits           5487
+  fuzzers            4192
+  generic            1520
+  normal            17053
+  reconnaissance     1998
+  shellcode           291
+  worms                34
+  TOTAL             32457
+
+train before rebalancing:
+  analysis           1626
+  backdoor           1504
+  dos                4400
+  exploits          21947
+  fuzzers           16768
+  generic            6079
+  normal            68211
+  reconnaissance     7993
+  shellcode          1165
+  worms               137
+  TOTAL            129830
+
+train after rebalancing (cap 2500, Normal 6000, floor 800):
+  analysis           1626
+  backdoor           1504
+  dos                2500
+  exploits           2500
+  fuzzers            2500
+  generic            2500
+  normal             6000
+  reconnaissance     2500
+  shellcode          1165
+  worms               800
+  TOTAL             23595
